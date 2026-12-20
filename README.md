@@ -16,31 +16,40 @@
 <br>
 
 <p align="center">
-  <img src="docs/shot-seleccion.png" alt="Draftborn durante la selección de campeón: tu equipo a la izquierda, los rivales a la derecha y tu campeón al medio" width="100%">
+  <img src="docs/shot-seleccion.png" alt="Draftborn durante la selección de campeón: la build de Ahri contra Zed, tu equipo a la izquierda y los rivales a la derecha" width="100%">
 </p>
 
-**Draftborn** es una app para League of Legends que mira tu selección de campeón y te ayuda a ganarla: qué pickear, con qué build y runas, qué le falta a tu equipo y cómo jugar contra tu rival. Los datos salen de partidas de jugadores Master+ del parche actual, no de opiniones.
+**Draftborn** es una app para League of Legends que mira tu selección de campeón y te ayuda a ganarla: qué pickear, con qué build y runas, qué le falta a tu equipo y cómo jugar contra tu rival. Los datos salen de partidas de Maestro para arriba de 13 regiones, del parche actual, no de opiniones.
 
 Es liviana (3 MB, casi nada de memoria mientras esperas partida) y vive en la bandeja de Windows: cuando entras a la selección, la ventana aparece sola.
 
-## Qué hace hoy
+## Qué hace
 
-- **Te muestra el draft al instante.** Tu equipo a la izquierda con sus roles, los rivales a la derecha y tu campeón al medio, en grande. Se va llenando en vivo a medida que cada uno elige.
-- **Aparece sola.** Queda en la bandeja y se abre cuando entras a la selección de campeón. Puedes apagar eso en Ajustes.
-- **Te avisa qué modo es.** Por ahora cubre la Grieta del Invocador (clasificatorias, normales y Clash). En ARAM, Arena y los demás modos te dice que no lo cubre, en vez de mostrar recomendaciones que no sirven ahí.
+- **El draft en vivo.** Tu equipo a la izquierda con sus roles, los rivales a la derecha y tu campeón al medio. Se va llenando a medida que cada uno elige.
+- **Picks, counters y bans.** Varias opciones según lo que le falta a tu equipo y contra quién te toca, con su porcentaje de victorias en high elo.
+- **Build y runas contra esos rivales.** Ítems, runas, orden de habilidades y hechizos, corregidos según el daño del equipo rival. *Cargar runas e ítems* los deja listos en el cliente con un botón.
+- **Cómo jugar el cruce.** Oro, experiencia y súbditos al minuto 15 contra tu rival, en qué fase de la partida gana tu campeón, tres consejos contra cada campeón y cómo lo arman los profesionales.
+- **Jungla.** La limpieza de tu campeón en video, el recorrido en el mapa según tu lado y por dónde empiezan los de high elo.
+- **El parche y los campeones.** Qué cambió en el parche, más fuerte o más débil, y la ficha de cada campeón con sus habilidades en video.
+- **En la partida (opcional).** Una ventana chica encima del juego con tu build según lo que compran los rivales y qué habilidad subir. Viene apagada: se activa en Ajustes, y Ctrl+Shift+D la muestra y la esconde.
 - **Se actualiza con un clic.** Cuando hay una versión nueva, Ajustes te lo dice y la instala.
 
-## Lo que viene
+Cubre la Grieta del Invocador (clasificatorias, normales y Clash). En ARAM, Arena y los demás modos te dice que no lo cubre, en vez de mostrar recomendaciones que no sirven ahí.
 
-Draftborn se está armando por etapas. Lo próximo, en este orden:
+<table>
+  <tr>
+    <td width="62%"><img src="docs/shot-jungla.png" alt="La pantalla de Jungla: el recorrido en el mapa y la limpieza en video"></td>
+    <td width="38%" align="center"><img src="docs/shot-partida.png" alt="La ventana encima del juego: la build contra Zed y qué habilidad subir"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>El recorrido según tu lado y la limpieza en video</sub></td>
+    <td align="center"><sub>La ventana encima del juego</sub></td>
+  </tr>
+</table>
 
-| | Qué | Cómo |
-| --- | --- | --- |
-| 1 | **Build y runas** | Contra los rivales que te tocaron, no la genérica. Un botón las carga en el cliente. |
-| 2 | **Picks, counters y bans** | Varias opciones según lo que le falta a tu equipo, incluso cuando el meta está raro. |
-| 3 | **Cómo jugar el cruce** | Qué hace fuerte a tu rival, cuándo pelear y cuándo no. |
-| 4 | **Jungla** | Por dónde empezar y el recorrido más rápido según si te tocó lado azul o rojo. |
-| 5 | **Dentro de la partida** | Una ventana chica encima del juego, que no tapa nada importante. |
+## Los datos de partidas son para un grupo
+
+Draftborn usa una clave personal de Riot, que solo sirve para un grupo chico y privado. Si estás en el grupo, la app te reconoce sola al abrir el cliente de League; si no, necesitas un código de invitación, que se pega en Ajustes. Sin eso la app igual funciona, pero sin builds ni números de high elo.
 
 ## No arriesga tu cuenta
 
@@ -48,8 +57,9 @@ Draftborn mira el juego **solo desde afuera**, con lo que el propio Riot deja ab
 
 - al cliente de LoL solo le **pregunta** cómo va la selección; nunca acepta partidas, ni pickea, ni banea, ni cambia hechizos por ti;
 - la única vez que **escribe** algo es cuando aprietas *Cargar runas e ítems*: crea una página de runas y un set de ítems propios de Draftborn, igual que las apps conocidas de builds;
+- dentro de la partida solo lee la API en vivo que abre el propio juego, y su ventana es una ventana aparte, transparente, que deja pasar los clics y no tapa minimapa, marcador, tienda ni habilidades;
 - no lee ni escribe la memoria del juego, no se inyecta y no manda teclas ni clics;
-- no sigue cooldowns, ultis ni hechizos rivales, que Riot prohíbe.
+- no sigue cooldowns, ultis ni hechizos rivales, y no tiene timers de jungla.
 
 No hay que crear cuenta y no muestra nombres de otros jugadores.
 
@@ -67,7 +77,7 @@ Desde ahí parte sola con Windows, escondida en la bandeja, hasta que entres a u
     <td width="50%"><img src="docs/shot-actualizar.png" alt="Aviso de versión nueva en Ajustes"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Idioma, inicio con Windows y abrirse sola</sub></td>
+    <td align="center"><sub>Idioma, inicio con Windows y la ventana de la partida</sub></td>
     <td align="center"><sub>Cuando hay una versión nueva, se instala con un clic</sub></td>
   </tr>
 </table>
@@ -79,9 +89,18 @@ Cada versión viene firmada: la app comprueba la firma antes de instalarla, así
 <details>
 <summary><b>English</b></summary>
 
-Draftborn is a League of Legends app that watches your champion select and helps you win it: what to pick, which build and runes to take against those opponents, what your team is missing and how to play your matchup, based on Master+ games from the current patch. Today it shows the live draft (your team, the enemies and your champion) and opens by itself when champ select starts; builds, picks and matchup tips are coming next.
+Draftborn is a League of Legends app that watches your champion select and helps you win it, based on Master+ games from 13 regions on the current patch:
 
-It only reads what Riot's client exposes. The single write is when you press *Load runes and items*, which creates a Draftborn rune page and item set. It never touches game memory, never injects or sends input, and never tracks enemy cooldowns.
+- the live draft, with picks, counters and bans for what your team is missing;
+- builds, runes, skill order and spells adjusted to the enemy team's damage, and a *Load runes and items* button;
+- how to play your matchup: gold, XP and CS at 15, when your champion wins, three tips against every champion and how pros build it;
+- jungle: your champion's clear on video and the route for your side of the map;
+- the patch changes and every champion's abilities;
+- an optional small window over the game with your build and which ability to level (turn it on in Settings; Ctrl+Shift+D hides it).
+
+Match data is for a small private group (Riot personal key): members are recognized automatically when the client opens; others need an invite code.
+
+It only reads what Riot's client and the game's own live API expose. The single write is when you press *Load runes and items*, which creates a Draftborn rune page and item set. It never touches game memory, never injects or sends input, never tracks enemy cooldowns and has no jungle timers.
 
 **Windows:** download [Draftborn-Windows.exe](https://github.com/FCollante/draftborn-descargas/releases/latest/download/Draftborn-Windows.exe). If SmartScreen says "Windows protected your PC", click **More info → Run anyway** (the installer isn't code-signed yet). The app is in Spanish and English (Settings).
 
